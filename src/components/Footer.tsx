@@ -96,6 +96,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/businessos/terms" className="hover:text-white">
+                  BusinessOS Terms of Service
+                </Link>
+              </li>
+              <li>
                 <Link
                   href="/businessos/delete-account"
                   className="hover:text-white"

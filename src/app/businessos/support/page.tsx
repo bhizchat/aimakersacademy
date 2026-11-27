@@ -144,7 +144,7 @@ export default function BusinessOSSupportPage() {
               Privacy Policy
             </Link>
             <Link
-              href="/terms-of-service"
+              href="/businessos/terms"
               className="font-semibold text-[#2F6FE4] hover:text-blue-700"
             >
               Terms of Service
